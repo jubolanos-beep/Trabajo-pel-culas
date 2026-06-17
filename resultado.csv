@@ -1,0 +1,151 @@
+,titulo,genero,calificacion,clasica,apreciacion
+0,The Shawshank Redemption,Drama,9.3,Si,Excelente
+1,The Godfather,Crimen,9.2,Si,Excelente
+2,The Dark Knight,Accion,9.0,No,Excelente
+3,The Godfather Part II,Crimen,9.0,Si,Excelente
+4,12 Angry Men,Drama,9.0,Si,Excelente
+5,The Lord of the Rings The Return of the King,Aventura,9.0,No,Excelente
+6,Schindlers List,Drama,9.0,Si,Excelente
+7,Pulp Fiction,Crimen,8.9,Si,Excelente
+8,Pixels,Comedia,5.6,No,Regular
+9,Norbit,Comedia,4.2,No,Mala
+10,The Emoji Movie,Animacion,3.4,No,Mala
+11,The Lord of the Rings The Fellowship of the Ring,Aventura,8.9,No,Excelente
+12,The Good the Bad and the Ugly,Western,8.8,Si,Excelente
+13,Forrest Gump,Drama,8.8,Si,Excelente
+14,Fight Club,Drama,8.8,No,Excelente
+15,The Lord of the Rings The Two Towers,Aventura,8.8,No,Excelente
+16,Inception,Ciencia Ficcion,8.8,No,Excelente
+17,Star Wars Episode V The Empire Strikes Back,Ciencia Ficcion,8.7,Si,Excelente
+18,The Matrix,Ciencia Ficcion,8.7,No,Excelente
+19,Goodfellas,Crimen,8.7,Si,Excelente
+20,One Flew Over the Cuckoos Nest,Drama,8.7,Si,Excelente
+21,Se7en,Thriller,8.6,No,Excelente
+22,Interstellar,Ciencia Ficcion,8.7,No,Excelente
+23,The Silence of the Lambs,Thriller,8.6,Si,Excelente
+24,Saving Private Ryan,Guerra,8.6,No,Excelente
+25,City of God,Crimen,8.6,No,Excelente
+26,The Green Mile,Drama,8.6,No,Excelente
+27,Life Is Beautiful,Drama,8.6,No,Excelente
+28,Terminator 2 Judgment Day,Accion,8.6,Si,Excelente
+29,Back to the Future,Ciencia Ficcion,8.5,Si,Excelente
+30,Spirited Away,Animacion,8.6,No,Excelente
+31,The Pianist,Drama,8.5,No,Excelente
+32,Parasite,Thriller,8.5,No,Excelente
+33,Gladiator,Accion,8.5,No,Excelente
+34,Whiplash,Drama,8.5,No,Excelente
+35,The Departed,Crimen,8.5,No,Excelente
+36,The Prestige,Drama,8.5,No,Excelente
+37,The Lion King,Animacion,8.5,Si,Excelente
+38,National Treasure,Aventura,6.9,No,Regular
+39,The Da Vinci Code,Misterio,6.6,No,Regular
+40,Angels and Demons,Misterio,6.7,No,Regular
+41,World War Z,Terror,7.0,No,Buena
+42,I Am Legend,Ciencia Ficcion,7.2,No,Buena
+43,War of the Worlds,Ciencia Ficcion,6.5,No,Regular
+44,Oblivion,Ciencia Ficcion,7.0,No,Buena
+45,Passengers,Ciencia Ficcion,7.0,No,Buena
+46,Lucy,Ciencia Ficcion,6.4,No,Regular
+47,Memento,Thriller,8.4,No,Buena
+48,Apocalypse Now,Guerra,8.4,Si,Buena
+49,Alien,Ciencia Ficcion,8.4,Si,Buena
+50,The Shining,Terror,8.4,Si,Buena
+51,Django Unchained,Western,8.4,No,Buena
+52,WALL-E,Animacion,8.4,No,Buena
+53,Avengers Infinity War,Accion,8.4,No,Buena
+54,Avengers Endgame,Accion,8.4,No,Buena
+55,Toy Story,Animacion,8.3,No,Buena
+56,Coco,Animacion,8.4,No,Buena
+57,Jurassic Park,Aventura,8.2,Si,Buena
+58,The Truman Show,Drama,8.2,No,Buena
+59,Mad Max Fury Road,Accion,8.1,No,Buena
+60,Blade Runner 2049,Ciencia Ficcion,8.0,No,Buena
+61,The Social Network,Drama,7.8,No,Buena
+62,Batman Forever,Accion,5.4,No,Regular
+63,Batman and Robin,Accion,3.8,No,Mala
+64,The Happening,Thriller,5.0,No,Regular
+65,After Earth,Ciencia Ficcion,4.8,No,Mala
+66,The Mummy Returns,Aventura,6.4,No,Regular
+67,A Quiet Place Part II,Terror,7.2,No,Buena
+68,The Conjuring,Terror,7.5,No,Buena
+69,The Conjuring 2,Terror,7.3,No,Buena
+70,Annabelle,Terror,5.4,No,Regular
+71,Annabelle Creation,Terror,6.5,No,Regular
+72,Jurassic World Dominion,Aventura,5.6,No,Regular
+73,Transformers Revenge of the Fallen,Accion,6.0,No,Regular
+74,Transformers The Last Knight,Accion,5.2,No,Regular
+75,Venom,Accion,6.6,No,Regular
+76,Venom Let There Be Carnage,Accion,5.9,No,Regular
+77,The Amazing Spider-Man 2,Accion,6.5,No,Regular
+78,Eternals,Accion,6.3,No,Regular
+79,Thor The Dark World,Accion,6.7,No,Regular
+80,The Last Airbender,Aventura,2.5,No,Pesima
+81,2012,Ciencia Ficcion,5.8,No,Regular
+82,Moonfall,Ciencia Ficcion,5.1,No,Regular
+83,The Day After Tomorrow,Ciencia Ficcion,6.5,No,Regular
+84,Godzilla King of the Monsters,Ciencia Ficcion,6.0,No,Regular
+85,Pacific Rim,Aventura,6.9,No,Regular
+86,Uncharted,Aventura,6.3,No,Regular
+87,The Meg,Aventura,5.7,No,Regular
+88,San Andreas,Aventura,6.1,No,Regular
+89,The Tourist,Romance,6.0,No,Regular
+90,Mission Impossible Ghost Protocol,Accion,7.4,No,Buena
+91,Mission Impossible Fallout,Accion,7.7,No,Buena
+92,Spectre,Accion,6.8,No,Regular
+93,No Time to Die,Accion,7.3,No,Buena
+94,Valentines Day,Romance,5.7,No,Regular
+95,Dear John,Romance,6.3,No,Regular
+96,The Vow,Romance,6.8,No,Regular
+97,50 Shades of Grey,Romance,3.5,No,Mala
+98,27 Dresses,Romance,6.1,No,Regular
+99,Ghost Rider,Accion,5.3,No,Regular
+100,Fantastic Four,Accion,4.0,No,Mala
+101,Green Lantern,Accion,5.5,No,Regular
+102,Morbius,Accion,5.1,No,Regular
+103,The Expendables 3,Accion,6.1,No,Regular
+104,Grown Ups,Comedia,6.0,No,Regular
+105,Paul Blart Mall Cop,Comedia,5.3,No,Regular
+106,Cars 2,Animacion,6.2,No,Regular
+107,Hotel Transylvania,Animacion,7.0,No,Buena
+108,Minions,Animacion,6.4,No,Regular
+109,Rocky,Drama,8.1,Si,Buena
+110,Rocky II,Drama,7.3,Si,Buena
+111,Rocky III,Drama,6.8,Si,Regular
+112,Rocky IV,Drama,6.9,Si,Regular
+113,Creed,Drama,7.6,No,Buena
+114,Creed II,Drama,7.1,No,Buena
+115,Rambo First Blood,Accion,7.7,Si,Buena
+116,Rambo First Blood Part II,Accion,6.5,Si,Regular
+117,Rambo III,Accion,5.8,Si,Regular
+118,John Wick,Accion,7.5,No,Buena
+119,John Wick Chapter 2,Accion,7.4,No,Buena
+120,John Wick Chapter 3 Parabellum,Accion,7.4,No,Buena
+121,John Wick Chapter 4,Accion,7.7,No,Buena
+122,Top Gun,Accion,6.9,Si,Regular
+123,Top Gun Maverick,Accion,8.2,No,Buena
+124,Mission Impossible,Accion,7.2,No,Buena
+125,Mission Impossible 2,Accion,6.1,No,Regular
+126,Mission Impossible III,Accion,6.9,No,Regular
+127,Casino Royale,Accion,8.0,No,Buena
+128,Quantum of Solace,Accion,6.6,No,Regular
+129,Skyfall,Accion,7.8,No,Buena
+130,Shrek,Animacion,7.9,No,Buena
+131,Shrek 2,Animacion,7.4,No,Buena
+132,Shrek the Third,Animacion,6.1,No,Regular
+133,Shrek Forever After,Animacion,6.3,No,Regular
+134,Finding Nemo,Animacion,8.2,No,Buena
+135,Finding Dory,Animacion,7.3,No,Buena
+136,Monsters Inc,Animacion,8.1,No,Buena
+137,Monsters University,Animacion,7.2,No,Buena
+138,Inside Out,Animacion,8.1,No,Buena
+139,Inside Out 2,Animacion,7.6,No,Buena
+140,Frozen,Animacion,7.4,No,Buena
+141,Frozen II,Animacion,6.8,No,Regular
+142,Brave,Animacion,7.1,No,Buena
+143,A Quiet Place,Terror,7.5,No,Buena
+144,Insidious,Terror,6.8,No,Regular
+145,Insidious Chapter 2,Terror,6.5,No,Regular
+146,Saw,Terror,7.6,No,Buena
+147,Saw II,Terror,6.6,No,Regular
+148,The Ring,Terror,7.1,No,Buena
+149,The Nun,Terror,5.3,No,Regular
